@@ -1,0 +1,288 @@
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\AD9767.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\AD9767_DDS_ZONG\gowin_pll\gowin_pll_dds.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\AD9767_DDS_ZONG\gowin_prom\rom_sine.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\AD9767_DDS_ZONG\gowin_prom_sawtooth\rom_sawtooth.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\AD9767_DDS_ZONG\gowin_prom_suare\rom_square.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\AD9767_DDS_ZONG\gowin_prom_triangle\rom_triangle.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\Gowin_PLL_24\Gowin_PLL_24.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\TOP.v'
+Undeclared symbol 'usb_busreset', assumed default net type 'wire'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\TOP.v":486)
+Undeclared symbol 'usb_txpktfin', assumed default net type 'wire'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\TOP.v":495)
+Undeclared symbol 'usb_highspeed', assumed default net type 'wire'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\TOP.v":535)
+Undeclared symbol 'usb_suspend', assumed default net type 'wire'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\TOP.v":536)
+Undeclared symbol 'usb_online', assumed default net type 'wire'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\TOP.v":537)
+Undeclared symbol 'usb_sof', assumed default net type 'wire'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\TOP.v":553)
+Undeclared symbol 'PHY_RESET', assumed default net type 'wire'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\TOP.v":595)
+Undeclared symbol 'led_adc', assumed default net type 'wire'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\TOP.v":770)
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\ad9226_capture.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\async_fifo.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\top_adc.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\uart_rx.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\uart_tx.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\celiang2\freq_duty_to_uart_rx.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\ceshi.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\dac_data_controller.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\dac_data_convert.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\daccom.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\dds1.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\fifo_crtl.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\fifo_top\fifo_top.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\fixed_point_divider\fixed_point_divider.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\gowin_pll\gowin_pll.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\ad9226_capture_2.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\async_fifo_2.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\gowin_ddr\gowin_ddr.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\gowin_pll\gowin_pll.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\hdmi_color.v'
+Undeclared symbol 'clk_vga', assumed default net type 'wire'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\hdmi_color.v":55)
+WARN  (EX3638) : 'clk_vga' is already implicitly declared on line 55("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\hdmi_color.v":67)
+Undeclared symbol 'disp_data', assumed default net type 'wire'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\hdmi_color.v":93)
+WARN  (EX3638) : 'disp_data' is already implicitly declared on line 93("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\hdmi_color.v":107)
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\vga\disp_driver.v'
+Analyzing included file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\vga\disp_parameter_cfg.v'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\vga\disp_driver.v":16)
+Back to file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\vga\disp_driver.v'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\vga\disp_driver.v":16)
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\vga\disp_parameter_cfg.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\wave_generator.v'
+WARN  (EX3801) : Parameter 'LINE_WIDTH' becomes localparam in 'wave_generator' with formal parameter declaration list("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\wave_generator.v":129)
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\i2c_master.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\i2c_slave.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\pwm_data_convert.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\pwm_out.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\pwmcom.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\select_protocol.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\selector.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\spi\spi.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\sync_fifo\sync_rx_pkt_fifo.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\sync_fifo\sync_tx_pkt_fifo.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\sync_fifo\usb_fifo.v'
+Undeclared symbol 'c_fifo_empty', assumed default net type 'wire'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\sync_fifo\usb_fifo.v":1335)
+Undeclared symbol 'pkt_fifo_rd_pktfin', assumed default net type 'wire'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\sync_fifo\usb_fifo.v":1366)
+Undeclared symbol 'pkt_fifo_rd_act', assumed default net type 'wire'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\sync_fifo\usb_fifo.v":1367)
+Undeclared symbol 'pkt_fifo_empty', assumed default net type 'wire'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\sync_fifo\usb_fifo.v":1470)
+Undeclared symbol 'c_fifo_empty', assumed default net type 'wire'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\sync_fifo\usb_fifo.v":1515)
+Undeclared symbol 'arempty_val', assumed default net type 'wire'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\sync_fifo\usb_fifo.v":1669)
+Undeclared symbol 'awfull_val', assumed default net type 'wire'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\sync_fifo\usb_fifo.v":1703)
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart\uart.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart\usb_uart_config.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart3.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart3_system_controller.v'
+WARN  (EX3012) : Empty statement in sequential block("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart3_system_controller.v":44)
+WARN  (EX3012) : Empty statement in sequential block("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart3_system_controller.v":47)
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb2_0_softphy\usb2_0_softphy.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb_descriptor.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb_device_controller\usb_device_controller.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\which.v'
+Analyzing Verilog file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\wjb\gowin_pll_wjb.v'
+Analyzing VHDL file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart\uart_rx.vhd'
+Analyzing entity 'uart_rx'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart\uart_rx.vhd":14)
+Analyzing architecture 'full'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart\uart_rx.vhd":37)
+Analyzing VHDL file 'C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart\uart_tx.vhd'
+Analyzing entity 'uart_tx'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart\uart_tx.vhd":14)
+Analyzing architecture 'full'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart\uart_tx.vhd":34)
+WARN  (EX3073) : Port 'led' remains unconnected for this instance("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\TOP.v":806)
+Compiling module 'Top'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\TOP.v":1)
+Compiling module 'uart3'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart3.v":2)
+Compiling module 'spi(CLK_FREQ=30'd60000000)'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\spi\spi.v":4)
+Compiling module 'I2C_MASTER'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\i2c_master.v":8)
+Compiling module 'pwmcom'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\pwmcom.v":1)
+Compiling module 'pwm_data_convert'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\pwm_data_convert.v":1)
+Compiling module 'pwm_out'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\pwm_out.v":1)
+Extracting RAM for identifier 'period'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\pwm_out.v":12)
+Extracting RAM for identifier 'compare'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\pwm_out.v":13)
+Extracting RAM for identifier 'cnt'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\pwm_out.v":14)
+Compiling module 'daccom'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\daccom.v":1)
+Compiling module 'dac_data_convert'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\dac_data_convert.v":1)
+Compiling module 'dac_data_controller'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\dac_data_controller.v":1)
+WARN  (EX3670) : Actual bit length 48 differs from formal bit length 49 for port 'data'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\TOP.v":307)
+Compiling module 'Gowin_PLL_125M'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\AD9767_DDS_ZONG\gowin_pll\gowin_pll_dds.v":10)
+Compiling module 'AD9767'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\AD9767.v":1)
+Compiling module 'dds_module'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\dds1.v":1)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 14("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\dds1.v":46)
+Compiling module 'rom_sine'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\AD9767_DDS_ZONG\gowin_prom\rom_sine.v":10)
+WARN  (EX3670) : Actual bit length 32 differs from formal bit length 1 for port 'oce'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\dds1.v":59)
+WARN  (EX3670) : Actual bit length 32 differs from formal bit length 1 for port 'ce'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\dds1.v":60)
+WARN  (EX3670) : Actual bit length 14 differs from formal bit length 9 for port 'ad'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\dds1.v":62)
+Compiling module 'rom_square'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\AD9767_DDS_ZONG\gowin_prom_suare\rom_square.v":10)
+WARN  (EX3670) : Actual bit length 32 differs from formal bit length 1 for port 'oce'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\dds1.v":68)
+WARN  (EX3670) : Actual bit length 32 differs from formal bit length 1 for port 'ce'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\dds1.v":69)
+WARN  (EX3670) : Actual bit length 14 differs from formal bit length 9 for port 'ad'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\dds1.v":71)
+Compiling module 'rom_triangle'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\AD9767_DDS_ZONG\gowin_prom_triangle\rom_triangle.v":10)
+WARN  (EX3670) : Actual bit length 32 differs from formal bit length 1 for port 'oce'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\dds1.v":76)
+WARN  (EX3670) : Actual bit length 32 differs from formal bit length 1 for port 'ce'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\dds1.v":77)
+WARN  (EX3670) : Actual bit length 14 differs from formal bit length 9 for port 'ad'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\dds1.v":79)
+Compiling module 'rom_sawtooth'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\AD9767_DDS_ZONG\gowin_prom_sawtooth\rom_sawtooth.v":10)
+WARN  (EX3670) : Actual bit length 32 differs from formal bit length 1 for port 'oce'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\dds1.v":84)
+WARN  (EX3670) : Actual bit length 32 differs from formal bit length 1 for port 'ce'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\dds1.v":85)
+WARN  (EX3670) : Actual bit length 14 differs from formal bit length 9 for port 'ad'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\dds1.v":87)
+Compiling module 'Gowin_PLL_24'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\Gowin_PLL_24\Gowin_PLL_24.v":10)
+Compiling module 'Gowin_PLL'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\gowin_pll\gowin_pll.v":10)
+Compiling module 'uart3_system_controller'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart3_system_controller.v":1)
+WARN  (EX2420) : Latch inferred for net 'adc_or_celiang[1]'; We do not recommend the use of latches in FPGA designs, as they may lead to timing problems("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart3_system_controller.v":50)
+Compiling module 'selector'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\selector.v":1)
+Compiling module 'UART'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart\uart.v":12)
+Switching to VHDL mode to elaborate design unit 'UART_TX'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart\uart.v":99)
+Processing 'UART_TX(FULL)'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart\uart_tx.vhd":14)
+'others' clause is never selected("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart\uart_tx.vhd":466)
+Returning to Verilog mode to proceed with elaboration("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart\uart.v":99)
+Switching to VHDL mode to elaborate design unit 'UART_RX'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart\uart.v":124)
+Processing 'UART_RX(p_parity_bit="odd")(1,3)(FULL)'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart\uart_rx.vhd":14)
+'others' clause is never selected("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart\uart_rx.vhd":492)
+Returning to Verilog mode to proceed with elaboration("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart\uart.v":124)
+Compiling module 'Fixed_Point_Divider_Top'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\fixed_point_divider\fixed_point_divider.v":1000)
+Compiling module '**'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\fixed_point_divider\fixed_point_divider.v":0)
+Compiling module 'usb_fifo'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\sync_fifo\usb_fifo.v":89)
+Compiling module 'usb_tx_buf(P_ENDPOINT=2,P_ASIZE=4'd12)'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\sync_fifo\usb_fifo.v":1279)
+Compiling module 'clk_cross_fifo'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\sync_fifo\usb_fifo.v":1565)
+Extracting RAM for identifier 'mem'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\sync_fifo\usb_fifo.v":1611)
+Compiling module 'sync_tx_pkt_fifo(ASIZE=4'b1100)'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\sync_fifo\sync_tx_pkt_fifo.v":22)
+Extracting RAM for identifier 'RAM'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\sync_fifo\sync_tx_pkt_fifo.v":46)
+Compiling module 'usb_rx_buf(P_ENDPOINT=2,P_AFULL=13'd2048,P_ASIZE=4'd12)'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\sync_fifo\usb_fifo.v":1402)
+Compiling module 'sync_rx_pkt_fifo(ASIZE=4'b1100)'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\sync_fifo\sync_rx_pkt_fifo.v":22)
+Extracting RAM for identifier 'RAM'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\sync_fifo\sync_rx_pkt_fifo.v":46)
+Compiling module 'USB_Device_Controller_Top'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb_device_controller\usb_device_controller.v":6792)
+Compiling module '**'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb_device_controller\usb_device_controller.v":0)
+Compiling module '**'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb_device_controller\usb_device_controller.v":0)
+Compiling module '**'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb_device_controller\usb_device_controller.v":0)
+Compiling module '**'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb_device_controller\usb_device_controller.v":0)
+Compiling module '**'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb_device_controller\usb_device_controller.v":0)
+Compiling module '**'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb_device_controller\usb_device_controller.v":0)
+Compiling module '**'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb_device_controller\usb_device_controller.v":0)
+Compiling module 'usb_desc(PRODUCTID=16'h0000,HSSUPPORT=1,SELFPOWERED=1)'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb_descriptor.v":3)
+Compiling module 'USB2_0_SoftPHY_Top'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb2_0_softphy\usb2_0_softphy.v":4741)
+Compiling module '**'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb2_0_softphy\usb2_0_softphy.v":0)
+Compiling module '**'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb2_0_softphy\usb2_0_softphy.v":0)
+Compiling module '**'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb2_0_softphy\usb2_0_softphy.v":0)
+Compiling module '**'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb2_0_softphy\usb2_0_softphy.v":0)
+Compiling module '**'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb2_0_softphy\usb2_0_softphy.v":0)
+Compiling module '**'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb2_0_softphy\usb2_0_softphy.v":0)
+Compiling module '**'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb2_0_softphy\usb2_0_softphy.v":0)
+Compiling module '**'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb2_0_softphy\usb2_0_softphy.v":0)
+Compiling module '**'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb2_0_softphy\usb2_0_softphy.v":0)
+Compiling module '**'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb2_0_softphy\usb2_0_softphy.v":0)
+Compiling module '**'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb2_0_softphy\usb2_0_softphy.v":0)
+Compiling module '**'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb2_0_softphy\usb2_0_softphy.v":0)
+Compiling module '**'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb2_0_softphy\usb2_0_softphy.v":0)
+Compiling module '**'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb2_0_softphy\usb2_0_softphy.v":0)
+Compiling module '**'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb2_0_softphy\usb2_0_softphy.v":0)
+Compiling module '**'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb2_0_softphy\usb2_0_softphy.v":0)
+Compiling module '**'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb2_0_softphy\usb2_0_softphy.v":0)
+Compiling module 'usb_uart_config(ENDPT_UART_CONFIG=4'b0000)'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart\usb_uart_config.v":12)
+Compiling module 'ceshi(GATE_TIME=16'd100)'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\ceshi.v":10)
+Compiling module 'freq_duty_to_uart_rx'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\celiang2\freq_duty_to_uart_rx.v":9)
+Compiling module 'fifo_crtl'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\fifo_crtl.v":4)
+Compiling module 'Gowin_PLL_wjb'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\wjb\gowin_pll_wjb.v":10)
+Compiling module 'top_adc'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\top_adc.v":1)
+WARN  (EX3791) : Expression size 27 truncated to fit in target size 26("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\top_adc.v":30)
+Compiling module 'ad9226_capture'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\ad9226_capture.v":1)
+Compiling module 'fifo_top'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\fifo_top\fifo_top.v":1098)
+Compiling module '**'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\fifo_top\fifo_top.v":0)
+WARN  (EX3670) : Actual bit length 32 differs from formal bit length 1 for port 'Reset'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\top_adc.v":73)
+WARN  (EX3670) : Actual bit length 32 differs from formal bit length 1 for port 'WrEn'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\top_adc.v":76)
+Compiling module 'uart_tx(BAUD=115200)'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\uart_tx.v":1)
+Compiling module 'uart_rx'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\uart_rx.v":1)
+WARN  (EX3791) : Expression size 10 truncated to fit in target size 9("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\uart_rx.v":64)
+WARN  (EX3791) : Expression size 4 truncated to fit in target size 3("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\uart_rx.v":83)
+WARN  (EX3791) : Expression size 10 truncated to fit in target size 9("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\uart_rx.v":86)
+WARN  (EX3791) : Expression size 10 truncated to fit in target size 9("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\uart_rx.v":103)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 16("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\top_adc.v":198)
+WARN  (EX2565) : Input 'AlmostEmptyTh[11]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\top_adc.v":86)
+WARN  (EX2565) : Input 'AlmostEmptyTh[10]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\top_adc.v":86)
+WARN  (EX2565) : Input 'AlmostEmptyTh[9]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\top_adc.v":86)
+WARN  (EX2565) : Input 'AlmostEmptyTh[8]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\top_adc.v":86)
+WARN  (EX2565) : Input 'AlmostEmptyTh[7]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\top_adc.v":86)
+WARN  (EX2565) : Input 'AlmostEmptyTh[6]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\top_adc.v":86)
+WARN  (EX2565) : Input 'AlmostEmptyTh[5]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\top_adc.v":86)
+WARN  (EX2565) : Input 'AlmostEmptyTh[4]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\top_adc.v":86)
+WARN  (EX2565) : Input 'AlmostEmptyTh[3]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\top_adc.v":86)
+WARN  (EX2565) : Input 'AlmostEmptyTh[2]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\top_adc.v":86)
+WARN  (EX2565) : Input 'AlmostEmptyTh[1]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\top_adc.v":86)
+WARN  (EX2565) : Input 'AlmostEmptyTh[0]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\top_adc.v":86)
+Compiling module 'which'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\which.v":1)
+Compiling module 'select_protocol'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\select_protocol.v":1)
+Compiling module 'hdmi_color'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\hdmi_color.v":1)
+WARN  (EX3791) : Expression size 3 truncated to fit in target size 2("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\hdmi_color.v":26)
+Compiling module 'ad9226_capture_2'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\ad9226_capture_2.v":1)
+Compiling module 'async_fifo_2'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\async_fifo_2.v":1)
+Extracting RAM for identifier 'mem'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\async_fifo_2.v":21)
+Compiling module 'Gowin_PLL_1'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\gowin_pll\gowin_pll.v":10)
+Compiling module 'disp_driver'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\vga\disp_driver.v":18)
+Compiling module 'wave_generator(DC_OFFSET=2048,GAIN=6)'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\wave_generator.v":5)
+Extracting RAM for identifier 'waveform_y'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\wave_generator.v":27)
+WARN  (EX3791) : Expression size 11 truncated to fit in target size 10("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\wave_generator.v":48)
+WARN  (EX3791) : Expression size 33 truncated to fit in target size 17("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\wave_generator.v":75)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 12("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\wave_generator.v":81)
+Compiling module 'dvi_encoder'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":38)
+Compiling module 'encode'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":106)
+WARN  (EX2629) : Delay control is not supported for synthesis("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":133)
+WARN  (EX2629) : Delay control is not supported for synthesis("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":134)
+WARN  (EX2629) : Delay control is not supported for synthesis("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":161)
+WARN  (EX2629) : Delay control is not supported for synthesis("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":162)
+WARN  (EX2629) : Delay control is not supported for synthesis("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":178)
+WARN  (EX2629) : Delay control is not supported for synthesis("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":179)
+WARN  (EX2629) : Delay control is not supported for synthesis("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":180)
+WARN  (EX2629) : Delay control is not supported for synthesis("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":181)
+WARN  (EX2629) : Delay control is not supported for synthesis("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":192)
+WARN  (EX2629) : Delay control is not supported for synthesis("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":193)
+WARN  (EX2629) : Delay control is not supported for synthesis("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":194)
+WARN  (EX2629) : Delay control is not supported for synthesis("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":195)
+WARN  (EX2629) : Delay control is not supported for synthesis("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":197)
+WARN  (EX2629) : Delay control is not supported for synthesis("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":198)
+WARN  (EX3791) : Expression size 9 truncated to fit in target size 8("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":199)
+WARN  (EX2629) : Delay control is not supported for synthesis("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":199)
+WARN  (EX2629) : Delay control is not supported for synthesis("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":200)
+WARN  (EX2629) : Delay control is not supported for synthesis("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":202)
+WARN  (EX2629) : Delay control is not supported for synthesis("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":203)
+WARN  (EX2629) : Delay control is not supported for synthesis("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":204)
+WARN  (EX2629) : Delay control is not supported for synthesis("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":205)
+WARN  (EX2629) : Delay control is not supported for synthesis("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":209)
+WARN  (EX2629) : Delay control is not supported for synthesis("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":211)
+WARN  (EX2629) : Delay control is not supported for synthesis("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":212)
+WARN  (EX2629) : Delay control is not supported for synthesis("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":213)
+WARN  (EX2629) : Delay control is not supported for synthesis("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":214)
+Compiling module 'serdes_4b_10to1'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v":222)
+Compiling module 'Gowin_DDR'("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\gowin_ddr\gowin_ddr.v":9)
+WARN  (EX1998) : Net 'uart_tx_adc' does not have a driver("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\TOP.v":739)
+WARN  (EX2565) : Input 'button' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\TOP.v":442)
+NOTE  (EX0101) : Current top module is "Top"
+WARN  (AG0100) : Find logical loop signal : "hdmi_color/n34_s"("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\hdmi_color.v":57)
+WARN  (AG0100) : Find logical loop signal : "hdmi_color/n35_s"("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\hdmi_color.v":57)
+WARN  (AG0100) : Find logical loop signal : "hdmi_color/adc_fifo_inst/winc_s"("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\async_fifo_2.v":27)
+WARN  (AG0100) : Find logical loop signal : "hdmi_color/adc_fifo_inst/add_5_s"("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\async_fifo_2.v":28)
+WARN  (AG0100) : Find logical loop signal : "hdmi_color/adc_fifo_inst/wgray_next_0_s"("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\async_fifo_2.v":29)
+WARN  (AG0100) : Find logical loop signal : "hdmi_color/adc_fifo_inst/n339_s"("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\async_fifo_2.v":73)
+WARN  (AG0100) : Find logical loop signal : "hdmi_color/adc_fifo_inst/full_s"("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\async_fifo_2.v":73)
+WARN  (AG0100) : Find logical loop signal : "hdmi_color/n34_s"("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\hdmi_color.v":57)
+WARN  (AG0101) : The netlist is not one directed acyclic graph
+[5%] Running netlist conversion ...
+WARN  (CV0016) : Input spi_miso is unused("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\TOP.v":37)
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+WARN  (NL0002) : The module "Gowin_PLL_125M" instantiated to "Gowin_PLL_125M_inst" is swept in optimizing("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\TOP.v":326)
+WARN  (NL0002) : The module "fifo_crtl" instantiated to "u_FIFO_CTRL" is swept in optimizing("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\TOP.v":750)
+WARN  (NL0002) : The module "dac_data_convert" instantiated to "u_dac_data_convert" is swept in optimizing("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\TOP.v":303)
+WARN  (NL0002) : The module "pwm_data_convert" instantiated to "u_pwm_data_convert" is swept in optimizing("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\TOP.v":256)
+WARN  (NL0002) : The module "uart3_system_controller" instantiated to "uart3_system_controller" is swept in optimizing("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\TOP.v":402)
+WARN  (NL0002) : The module "which" instantiated to "which" is swept in optimizing("C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\TOP.v":781)
+[95%] Generate netlist file "C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\impl\gwsynthesis\gowin_usb_refdesign.vg" completed
+WARN  (CK3000) : The clock "Gowin_PLL_24/PLLA_inst/CLKOUT0.default_gen_clk"'s frequency does not match Gowin_PLL/PLLA_inst's param "FCLKIN = "50""
+WARN  (CK3000) : The clock "Gowin_PLL_24/PLLA_inst/CLKOUT0.default_gen_clk"'s frequency does not match Gowin_PLL/PLLA_inst's param "FCLKIN = "50""
+WARN  (CK3000) : Can't calculate clocks' relationship between: "u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb2_0_softphy/u_usb_phy_hs/i_rx_phy/u_cdr_serdes_x8_dx/fifo_rx/fifo_4to8_sub_inst/n9_6" and "u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb2_0_softphy/u_usb_phy_hs/clkdiv_inst/CLKOUT.default_gen_clk"
+WARN  (CK3000) : Can't calculate clocks' relationship between: "Gowin_PLL/PLLA_inst/CLKOUT1.default_gen_clk" and "CLK_IN"
+[100%] Generate report file "C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\impl\gwsynthesis\gowin_usb_refdesign_syn.rpt.html" completed
+GowinSynthesis finish

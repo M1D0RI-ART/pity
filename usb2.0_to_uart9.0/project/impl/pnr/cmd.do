@@ -1,0 +1,13 @@
+-d C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\impl\gwsynthesis\gowin_usb_refdesign.vg
+-p GW5A-25A-UBGA324-1
+-pn GW5A-LV25UG324ES
+-cst C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb_ref.cst
+-cfg C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\impl\pnr\device.cfg
+-sdc C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb_ref.sdc
+-bit
+-tr
+-ph
+-timing
+-place_option 1
+-correct_hold 1
+-route_maxfan 23

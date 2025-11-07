@@ -1,0 +1,33 @@
+Reading netlist file: "C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\impl\gwsynthesis\gowin_usb_refdesign.vg"
+Parsing netlist file "C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\impl\gwsynthesis\gowin_usb_refdesign.vg" completed
+Processing netlist completed
+Reading constraint file: "C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb_ref.cst"
+WARN  (CT1136) : Bank 5 vccio(2.5) is locked by other constraint or embedded port, conflicting BANK_VCCIO set by 'tmds_data_p_2_obuf' : IO_TYPE = LVCMOS33 in the same bank
+Physical Constraint parsed completed
+Running placement......
+WARN  (PR2030) : The constrained location has already been used
+WARN  (PR2016) : Instance 'dco_clk_obuf' cannot be placed according to constraint, for the location has already been used by 'dco_clk2_obuf' located in T11(IOB45[B])
+[10%] Placement Phase 0 completed
+[20%] Placement Phase 1 completed
+[30%] Placement Phase 2 completed
+WARN  (TA1118) : the clock "Gowin_PLL_24/PLLA_inst/CLKOUT0.default_gen_clk"'s frequency does not match Gowin_PLL/PLLA_inst's param "FCLKIN = "50""
+WARN  (TA1118) : the clock "Gowin_PLL_24/PLLA_inst/CLKOUT0.default_gen_clk"'s frequency does not match Gowin_PLL/PLLA_inst's param "FCLKIN = "50""
+WARN  (TA1117) : Can't calculate clocks' relationship between: "Gowin_PLL/PLLA_inst/CLKOUT1.default_gen_clk" and "CLK_IN"
+[50%] Placement Phase 3 completed
+Running routing......
+[60%] Routing Phase 0 completed
+[70%] Routing Phase 1 completed
+[80%] Routing Phase 2 completed
+WARN  (PR1014) : Generic routing resource will be used to clock signal 'test_signal_clk_d' by the specified constraint. And then it may lead to the excessive delay or skew
+[90%] Routing Phase 3 completed
+Running timing analysis......
+[95%] Timing analysis completed
+Placement and routing completed
+Bitstream generation in progress......
+Bitstream generation completed
+Generate file "C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\impl\pnr\gowin_usb_refdesign.pin.html" completed
+Generate file "C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\impl\pnr\gowin_usb_refdesign.rpt.html" completed
+Generate file "C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\impl\pnr\gowin_usb_refdesign.rpt.txt" completed
+Generate file "C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\impl\pnr\gowin_usb_refdesign.tr.html" completed
+Fri Nov  7 16:19:19 2025
+

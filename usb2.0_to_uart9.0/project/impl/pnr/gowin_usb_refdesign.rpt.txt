@@ -1,0 +1,459 @@
+//Copyright (C)2014-2023 Gowin Semiconductor Corporation.
+//All rights reserved.
+
+
+1. PnR Messages
+
+  <Report Title>: PnR Report
+  <Design File>: C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\impl\gwsynthesis\gowin_usb_refdesign.vg
+  <Physical Constraints File>: C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb_ref.cst
+  <Timing Constraints File>: C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb_ref.sdc
+  <Tool Version>: V1.9.9 (64-bit)
+  <Part Number>: GW5A-LV25UG324ES
+  <Device>: GW5A-25
+  <Device Version>: A
+  <Created Time>:Fri Nov  7 16:19:18 2025
+
+
+2. PnR Details
+
+  Running placement:
+    Placement Phase 0: CPU time = 0h 0m 1s, Elapsed time = 0h 0m 1s
+    Placement Phase 1: CPU time = 0h 0m 0.384s, Elapsed time = 0h 0m 0.384s
+    Placement Phase 2: CPU time = 0h 0m 3s, Elapsed time = 0h 0m 3s
+    Placement Phase 3: CPU time = 0h 0m 15s, Elapsed time = 0h 0m 15s
+    Total Placement: CPU time = 0h 0m 19s, Elapsed time = 0h 0m 19s
+ Running routing:
+    Routing Phase 0: CPU time = 0h 0m 0.004s, Elapsed time = 0h 0m 0.004s
+    Routing Phase 1: CPU time = 0h 1m 21s, Elapsed time = 0h 1m 21s
+    Routing Phase 2: CPU time = 0h 0m 0.369s, Elapsed time = 0h 0m 0.369s
+    Routing Phase 3: CPU time = 0h 0m 0s, Elapsed time = 0h 0m 0s
+    Total Routing: CPU time = 0h 1m 22s, Elapsed time = 0h 1m 22s
+ Generate output files:
+    CPU time = 0h 0m 2s, Elapsed time = 0h 0m 2s
+
+ Total Time and Memory Usage: CPU time = 0h 1m 43s, Elapsed time = 0h 1m 43s, Peak memory usage = 921MB
+
+
+3. Resource Usage Summary
+
+  ----------------------------------------------------------
+  Resources                   | Usage
+  ----------------------------------------------------------
+  Logic                       | 9123/23040  40%
+    --LUT,ALU,ROM16           | 8355(7234 LUT, 1121 ALU, 0 ROM16)
+    --SSRAM(RAM16)            | 128
+  Register                    | 3718/23685  16%
+    --Logic Register as Latch | 0/23040  0%
+    --Logic Register as FF    | 3677/23040  16%
+    --I/O Register as Latch   | 0/645  0%
+    --I/O Register as FF      | 41/645  7%
+  CLS                         | 5962/11520  52%
+  I/O Port                    | 78
+  I/O Buf                     | 76
+    --Input Buf               | 17
+    --Output Buf              | 56
+    --Inout Buf               | 3
+  IOLOGIC                     | 7%
+    --ODDR                    | 8
+    --IDES8                   | 2
+    --IDES16                  | 1
+    --OSER16                  | 1
+  BSRAM                       | 43%
+    --SDPB                    | 16
+    --pROM                    | 8
+  DSP                         | 15%
+    --MULT27X36               | 1
+    --MULTALU27X18            | 2
+  PLL                         | 5/6  84%
+  DDRDLL                      | 0/4  0%
+  DCS                         | 0/8  0%
+  DQCE                        | 0/24  0%
+  OSC                         | 0/1  0%
+  CLKDIV                      | 1/16  7%
+  DLLDLY                      | 0/8  0%
+  DQS                         | 0/8  0%
+  DHCEN                       | 1/16  7%
+  ==========================================================
+
+
+
+4. I/O Bank Usage Summary
+
+  -----------------------
+  I/O Bank  | Usage       
+  -----------------------
+  bank 0   | 0/30(0%)    
+  bank 1   | 1/29(3%)    
+  bank 2   | 26/27(96%)  
+  bank 3   | 26/27(96%)  
+  bank 4   | 11/35(31%)  
+  bank 5   | 16/25(64%)  
+  bank 6   | 1/17(5%)    
+  bank 7   | 0/27(0%)    
+  bank 10  | 0/4(0%)     
+  =======================
+
+
+5. Global Clock Usage Summary
+
+  -------------------------------
+  Global Clock  | Usage       
+  -------------------------------
+  PRIMARY       | 8/8(100%)
+  LW            | 8/8(100%)
+  GCLK_PIN      | 10/32(32%)
+  PLL           | 2/6(34%)
+  DDRDLL        | 0/4(0%)
+  CLKDIV        | 1/16(7%)
+  DLLDLY        | 0/8(0%)
+  ===============================
+
+
+6. Global Clock Signals
+
+  -------------------------------------------
+  Signal         | Global Clock   | Location
+  -------------------------------------------
+  CLK_IN_d       | PRIMARY        |  PTR0 PTR1
+  clk1_d         | PRIMARY        |  PTR1 PTR2
+  CLK24M         | PRIMARY        |  PTR0
+  PHY_CLKOUT     | PRIMARY        |  PTR0 PTR1 PTR2
+  dco_clk_d      | PRIMARY        |  PTR0 PTR1
+  u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb2_0_softphy/u_usb_phy_hs/sclk| PRIMARY        |  PTR0 PTR1
+  hdmi_color/clk_vga| PRIMARY        |  PTR0
+  hdmi_color/clk_vgax5| PRIMARY        |  PTR0
+  test_signal_clk_d| LW             |  -
+  PHY_RESET      | LW             |  -
+  dco_clk2_d     | LW             |  -
+  AD9767_inst/locked| LW             |  -
+  u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb2_0_softphy/u_usb_phy_hs/reset_calib_Z| LW             |  -
+  u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb2_0_softphy/u_usb_phy_hs/reset_w_0[1]| LW             |  -
+  u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb2_0_softphy/u_usb_phy_hs/reset_r_0[1]| LW             |  -
+  u_top_adc/your_instance_name/fifo_inst/reset_r[1]| LW             |  -
+  fclk_480M      | HCLK           |  -
+  u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb2_0_softphy/u_usb_phy_hs/fclk| HCLK           |  -
+  ===========================================
+
+
+7. Pinout by Port Name
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Port Name        | Diff Pair | Loc./Bank     | Constraint | Dir.  | Site     | IO Type    | Drive | Pull Mode | PCI Clamp | Hysteresis | Open Drain | Vref       | Single Resistor | Diff Resistor | BankVccio  | Pull Strength
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+CLK_IN           |           | T9/4          | Y          | in    | IOB29[A] | LVCMOS25D  | OFF   | NONE      | OFF       | NONE       | OFF        | OFF        | OFF             | OFF           | 2.5        | MEDIUM       
+usb_rxdp_i       |           | N5/5          | Y          | in    | IOB4[A]  | LVDS25     | OFF   | NONE      | OFF       | NONE       | OFF        | OFF        | OFF             | OFF           | 2.5        | NONE         
+usb_rxdn_i       |           | T12/4         | Y          | in    | IOB43[A] | LVDS25     | OFF   | NONE      | OFF       | NONE       | OFF        | OFF        | OFF             | OFF           | 2.5        | NONE         
+uart_rx          |           | U8/5          | Y          | in    | IOB22[A] | LVCMOS25   | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5        | MEDIUM       
+test_signal_clk  |           | E16/2         | Y          | in    | IOR16[A] | LVCMOS33   | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+adc_data[0]      |           | R11/4         | Y          | in    | IOB45[A] | LVCMOS25   | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5        | MEDIUM       
+adc_data[1]      |           | V15/4         | Y          | in    | IOB56[B] | LVCMOS25   | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5        | MEDIUM       
+adc_data[2]      |           | U15/4         | Y          | in    | IOB56[A] | LVCMOS25   | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5        | MEDIUM       
+adc_data[3]      |           | V16/4         | Y          | in    | IOB60[B] | LVCMOS25   | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5        | MEDIUM       
+adc_data[4]      |           | U16/4         | Y          | in    | IOB60[A] | LVCMOS25   | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5        | MEDIUM       
+adc_data[5]      |           | U18/3         | Y          | in    | IOB71[B] | LVCMOS33   | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+adc_data[6]      |           | U17/3         | Y          | in    | IOB71[A] | LVCMOS33   | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+adc_data[7]      |           | T18/3         | Y          | in    | IOB73[B] | LVCMOS33   | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+adc_data[8]      |           | T17/3         | Y          | in    | IOB73[A] | LVCMOS33   | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+adc_data[9]      |           | N14/3         | Y          | in    | IOB69[B] | LVCMOS33   | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+adc_data[10]     |           | M14/3         | Y          | in    | IOB69[A] | LVCMOS33   | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+adc_data[11]     |           | N16/3         | Y          | in    | IOB75[B] | LVCMOS33   | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+spi_miso         |           | H12/2         | Y          | in    | IOR5[A]  | LVCMOS33   | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+LED              |           | D14/1         | Y          | out   | IOT89[A] | LVCMOS33   | 8     | UP        | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+usb_pullup_en_o  |           | M11/4         | Y          | out   | IOB48[A] | LVCMOS25   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 2.5        | MEDIUM       
+pwmout[0]        |           | M16/3         | Y          | out   | IOB81[A] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+pwmout[1]        |           | L15/3         | Y          | out   | IOB91[A] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+pwmout[2]        |           | L14/3         | Y          | out   | IOB67[A] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+pwmout[3]        |           | M18/3         | Y          | out   | IOB81[B] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+pwmout[4]        |           | L16/3         | Y          | out   | IOB91[B] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+pwmout[5]        |           | M13/3         | Y          | out   | IOB67[B] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+pwmout[6]        |           | J16/3         | Y          | out   | IOB87[A] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+pwmout[7]        |           | H15/2         | Y          | out   | IOR24[A] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+WT0              |           | K14/2         | Y          | out   | IOR26[B] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+WT1              |           | K13/2         | Y          | out   | IOR29[B] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+clk0             |           | J13/2         | Y          | out   | IOR26[A] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+clk1             |           | K12/2         | Y          | out   | IOR29[A] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+out0[0]          |           | K15/2         | Y          | out   | IOR33[A] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+out0[1]          |           | K16/2         | Y          | out   | IOR33[B] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+out0[2]          |           | H13/2         | Y          | out   | IOR18[A] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+out0[3]          |           | H14/2         | Y          | out   | IOR18[B] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+out0[4]          |           | F17/2         | Y          | out   | IOR20[A] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+out0[5]          |           | F18/2         | Y          | out   | IOR20[B] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+out0[6]          |           | G16/2         | Y          | out   | IOR22[A] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+out0[7]          |           | G18/2         | Y          | out   | IOR22[B] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+out0[8]          |           | D17/2         | Y          | out   | IOR12[A] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+out0[9]          |           | D18/2         | Y          | out   | IOR12[B] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+out0[10]         |           | F14/2         | Y          | out   | IOR7[A]  | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+out0[11]         |           | G14/2         | Y          | out   | IOR7[B]  | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+out0[12]         |           | C17/2         | Y          | out   | IOR9[A]  | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+out0[13]         |           | C18/2         | Y          | out   | IOR9[B]  | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+out1[0]          |           | P16/3         | Y          | out   | IOB65[B] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+out1[1]          |           | P15/3         | Y          | out   | IOB65[A] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+out1[2]          |           | P18/3         | Y          | out   | IOB77[B] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+out1[3]          |           | P17/3         | Y          | out   | IOB77[A] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+out1[4]          |           | N18/3         | Y          | out   | IOB79[B] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+out1[5]          |           | N17/3         | Y          | out   | IOB79[A] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+out1[6]          |           | L18/3         | Y          | out   | IOB83[B] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+out1[7]          |           | L17/3         | Y          | out   | IOB83[A] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+out1[8]          |           | K18/3         | Y          | out   | IOB85[B] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+out1[9]          |           | K17/3         | Y          | out   | IOB85[A] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+out1[10]         |           | H18/3         | Y          | out   | IOB89[B] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+out1[11]         |           | H17/3         | Y          | out   | IOB89[A] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+out1[12]         |           | L13/2         | Y          | out   | IOR31[B] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+out1[13]         |           | L12/2         | Y          | out   | IOR31[A] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+dco_clk          |           | N8/5          | N          | out   | IOB24[B] | LVCMOS25   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 2.5        | MEDIUM       
+dco_clk2         |           | T11/4         | Y          | out   | IOB45[B] | LVCMOS25   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 2.5        | MEDIUM       
+protocol_clk     |           | F16/2         | Y          | out   | IOR14[B] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+protocol_data    |           | G13/2         | Y          | out   | IOR5[B]  | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+spi_cs_n         |           | F15/2         | Y          | out   | IOR14[A] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+uart_tx_adc_com  |           | V8/5          | Y          | out   | IOB22[B] | LVCMOS25   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 2.5        | MEDIUM       
+tmds_clk_p       |           | M10/5         | Y          | out   | IOB26[A] | LVCMOS25   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 2.5        | MEDIUM       
+tmds_clk_n       |           | N9/5          | Y          | out   | IOB26[B] | LVCMOS25   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 2.5        | MEDIUM       
+tmds_data_p[0]   |           | R7/5          | Y          | out   | IOB6[A]  | LVCMOS25   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 2.5        | MEDIUM       
+tmds_data_p[1]   |           | T6/5          | Y          | out   | IOB16[A] | LVCMOS25   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 2.5        | MEDIUM       
+tmds_data_p[2]   |           | P2/6          | N          | out   | IOL21[A] | LVCMOS33   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3        | MEDIUM       
+tmds_data_n[0]   |           | T7/5          | Y          | out   | IOB6[B]  | LVCMOS25   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 2.5        | MEDIUM       
+tmds_data_n[1]   |           | V6/5          | Y          | out   | IOB16[B] | LVCMOS25   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 2.5        | MEDIUM       
+tmds_data_n[2]   |           | T5/5          | Y          | out   | IOB12[B] | LVCMOS25   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 2.5        | MEDIUM       
+usb_dxp_io       | usb_dxn_io | U5,V5/5       | Y          | io    | IOB10    | LVDS25E    | 4     | NONE      | OFF       | NONE       | OFF        | OFF        | OFF             | OFF           | 2.5        | MEDIUM       
+usb_term_dp_io   |           | U7/5          | Y          | io    | IOB20[A] | LVCMOS25   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 2.5        | MEDIUM       
+usb_term_dn_io   |           | V7/5          | Y          | io    | IOB20[B] | LVCMOS25   | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 2.5        | MEDIUM       
+========================================================================================================================================================================================================================
+
+
+
+
+8. All Package Pins
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Loc./Bank| Signal           | Dir.  | Site     | IO Type  | Drive | Pull Mode | PCI Clamp | Hysteresis | Open Drain | Vref       | Single Resistor | Diff Resistor | Bank Vccio | Pull Strength
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+H4/7     | -                | in    | IOT1[A]  | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+H3/7     | -                | in    | IOT1[B]  | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+L5/7     | -                | in    | IOT3[A]  | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+K5/7     | -                | in    | IOT3[B]  | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+H5/7     | -                | in    | IOT5[B]  | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+G3/7     | -                | in    | IOT7[A]  | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+G1/7     | -                | in    | IOT7[B]  | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+H7/7     | -                | in    | IOT9[A]  | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+G6/7     | -                | in    | IOT9[B]  | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+F2/7     | -                | in    | IOT11[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+F1/7     | -                | in    | IOT11[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+J7/7     | -                | in    | IOT13[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+J6/7     | -                | in    | IOT13[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+E3/7     | -                | in    | IOT15[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+E1/7     | -                | in    | IOT15[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+F4/7     | -                | in    | IOT17[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+F3/7     | -                | in    | IOT17[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+D2/7     | -                | in    | IOT19[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+D1/7     | -                | in    | IOT19[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+L7/7     | -                | in    | IOT21[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+K6/7     | -                | in    | IOT21[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+E4/7     | -                | in    | IOT23[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+D3/7     | -                | in    | IOT23[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+F6/7     | -                | in    | IOT25[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+F5/7     | -                | in    | IOT25[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+C2/7     | -                | in    | IOT27[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+C1/7     | -                | in    | IOT27[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+D4/0     | -                | in    | IOT29[A] | LVCMOS33 | 8     | DOWN      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+C4/0     | -                | in    | IOT29[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+B2/0     | -                | in    | IOT31[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+A2/0     | -                | in    | IOT31[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+D6/0     | -                | in    | IOT33[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+C6/0     | -                | in    | IOT33[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+B3/0     | -                | in    | IOT35[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+A3/0     | -                | in    | IOT35[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+B4/0     | -                | in    | IOT37[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+A4/0     | -                | in    | IOT37[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+C5/0     | -                | in    | IOT39[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+A5/0     | -                | in    | IOT39[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+F7/0     | -                | in    | IOT41[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+E6/0     | -                | in    | IOT41[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+B6/0     | -                | in    | IOT43[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+A6/0     | -                | in    | IOT43[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+E7/0     | -                | in    | IOT45[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+E8/0     | -                | in    | IOT45[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+C7/0     | -                | in    | IOT48[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+A7/0     | -                | in    | IOT48[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+D8/0     | -                | in    | IOT50[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+C8/0     | -                | in    | IOT50[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+G8/0     | -                | in    | IOT52[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+F8/0     | -                | in    | IOT52[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+B8/0     | -                | in    | IOT54[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+A8/0     | -                | in    | IOT54[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+D9/0     | -                | in    | IOT56[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+C9/0     | -                | in    | IOT56[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+B9/0     | -                | in    | IOT58[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+A9/0     | -                | in    | IOT58[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+D11/1    | -                | in    | IOT61[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+C11/1    | -                | in    | IOT61[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+C10/1    | -                | in    | IOT63[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+A10/1    | -                | in    | IOT63[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+G9/1     | -                | in    | IOT66[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+F9/1     | -                | in    | IOT66[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+B11/1    | -                | in    | IOT68[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+A11/1    | -                | in    | IOT68[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+G11/1    | -                | in    | IOT70[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+F10/1    | -                | in    | IOT70[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+A12/1    | -                | in    | IOT72[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+F11/1    | -                | in    | IOT74[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+E11/1    | -                | in    | IOT74[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+D12/1    | -                | in    | IOT76[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+C12/1    | -                | in    | IOT76[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+C13/1    | -                | in    | IOT78[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+A13/1    | -                | in    | IOT78[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+F12/1    | -                | in    | IOT80[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+E12/1    | -                | in    | IOT80[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+B14/1    | -                | in    | IOT83[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+A14/1    | -                | in    | IOT83[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+F13/1    | -                | in    | IOT85[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+E13/1    | -                | in    | IOT85[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+C15/1    | -                | in    | IOT87[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+A15/1    | -                | in    | IOT87[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+D14/1    | LED              | out   | IOT89[A] | LVCMOS33 | 8     | UP        | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+C14/1    | -                | in    | IOT89[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+B16/1    | -                | in    | IOT91[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+A16/1    | -                | in    | IOT91[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+V2/5     | -                | in    | IOB1[A]  | LVCMOS25 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+T4/5     | -                | in    | IOB2[A]  | LVCMOS25 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+N5/5     | usb_rxdp_i(p)    | in    | IOB4[A]  | LVDS25   | OFF   | NONE      | OFF       | NONE       | OFF        | OFF        | OFF             | OFF           | 2.5   | NONE         
+P6/5     | usb_rxdp_i(n)    | in    | IOB4[B]  | LVDS25   | OFF   | NONE      | OFF       | NONE       | OFF        | OFF        | OFF             | OFF           | 2.5   | NONE         
+R7/5     | tmds_data_p[0]   | out   | IOB6[A]  | LVCMOS25 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+T7/5     | tmds_data_n[0]   | out   | IOB6[B]  | LVCMOS25 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+R3/5     | -                | in    | IOB8[A]  | LVCMOS25 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+T3/5     | -                | in    | IOB8[B]  | LVCMOS25 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+U5/5     | usb_dxp_io       | io    | IOB10[A] | LVDS25E  | 4     | NONE      | OFF       | NONE       | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+V5/5     | usb_dxn_io       | io    | IOB10[B] | LVDS25E  | 4     | NONE      | OFF       | NONE       | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+R5/5     | -                | in    | IOB12[A] | LVCMOS25 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+T5/5     | tmds_data_n[2]   | out   | IOB12[B] | LVCMOS25 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+N6/5     | -                | in    | IOB14[A] | LVCMOS25 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+P7/5     | -                | in    | IOB14[B] | LVCMOS25 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+T6/5     | tmds_data_p[1]   | out   | IOB16[A] | LVCMOS25 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+V6/5     | tmds_data_n[1]   | out   | IOB16[B] | LVCMOS25 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+P8/5     | -                | in    | IOB18[B] | LVCMOS25 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+U7/5     | usb_term_dp_io   | io    | IOB20[A] | LVCMOS25 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+V7/5     | usb_term_dn_io   | io    | IOB20[B] | LVCMOS25 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+U8/5     | uart_rx          | in    | IOB22[A] | LVCMOS25 | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+V8/5     | uart_tx_adc_com  | out   | IOB22[B] | LVCMOS25 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+M8/5     | -                | in    | IOB24[A] | LVCMOS25 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+N8/5     | dco_clk          | out   | IOB24[B] | LVCMOS25 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+M10/5    | tmds_clk_p       | out   | IOB26[A] | LVCMOS25 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+N9/5     | tmds_clk_n       | out   | IOB26[B] | LVCMOS25 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+T9/4     | CLK_IN(p)        | in    | IOB29[A] | LVCMOS25D | OFF   | NONE      | OFF       | NONE       | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+V9/4     | CLK_IN(n)        | in    | IOB29[B] | LVCMOS25D | OFF   | NONE      | OFF       | NONE       | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+R8/4     | -                | in    | IOB31[A] | LVCMOS25 | 8     | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+T8/4     | -                | in    | IOB31[B] | LVCMOS25 | 8     | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+U10/4    | -                | in    | IOB33[A] | LVCMOS25 | 8     | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+V10/4    | -                | in    | IOB33[B] | LVCMOS25 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+R10/4    | -                | in    | IOB35[A] | LVCMOS25 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+T10/4    | -                | in    | IOB35[B] | LVCMOS25 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+U3/4     | -                | in    | IOB37[A] | LVCMOS25 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+V3/4     | -                | in    | IOB37[B] | LVCMOS25 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+U11/4    | -                | in    | IOB39[A] | LVCMOS25 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+V11/4    | -                | in    | IOB39[B] | LVCMOS25 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+N10/4    | -                | in    | IOB41[A] | LVCMOS25 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+P11/4    | -                | in    | IOB41[B] | LVCMOS25 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+T12/4    | usb_rxdn_i(p)    | in    | IOB43[A] | LVDS25   | OFF   | NONE      | OFF       | NONE       | OFF        | OFF        | OFF             | OFF           | 2.5   | NONE         
+V12/4    | usb_rxdn_i(n)    | in    | IOB43[B] | LVDS25   | OFF   | NONE      | OFF       | NONE       | OFF        | OFF        | OFF             | OFF           | 2.5   | NONE         
+R11/4    | adc_data[0]      | in    | IOB45[A] | LVCMOS25 | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+T11/4    | dco_clk2         | out   | IOB45[B] | LVCMOS25 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+M11/4    | usb_pullup_en_o  | out   | IOB48[A] | LVCMOS25 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+N11/4    | -                | in    | IOB48[B] | LVCMOS25 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+U13/4    | -                | in    | IOB50[A] | LVCMOS25 | 8     | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+V13/4    | -                | in    | IOB50[B] | LVCMOS25 | 8     | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+N12/4    | -                | in    | IOB52[A] | LVCMOS25 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+P12/4    | -                | in    | IOB52[B] | LVCMOS25 | 8     | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+T14/4    | -                | in    | IOB54[A] | LVCMOS25 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+V14/4    | -                | in    | IOB54[B] | LVCMOS25 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+U15/4    | adc_data[2]      | in    | IOB56[A] | LVCMOS25 | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+V15/4    | adc_data[1]      | in    | IOB56[B] | LVCMOS25 | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+R13/4    | -                | in    | IOB58[A] | LVCMOS25 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+T13/4    | -                | in    | IOB58[B] | LVCMOS25 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+U16/4    | adc_data[4]      | in    | IOB60[A] | LVCMOS25 | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+V16/4    | adc_data[3]      | in    | IOB60[B] | LVCMOS25 | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+R15/4    | -                | in    | IOB62[A] | LVCMOS25 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+T15/4    | -                | in    | IOB62[B] | LVCMOS25 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+V17/4    | -                | in    | IOB64[A] | LVCMOS25 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 2.5   | MEDIUM       
+P15/3    | out1[1]          | out   | IOB65[A] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+P16/3    | out1[0]          | out   | IOB65[B] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+L14/3    | pwmout[2]        | out   | IOB67[A] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+M13/3    | pwmout[5]        | out   | IOB67[B] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+M14/3    | adc_data[10]     | in    | IOB69[A] | LVCMOS33 | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+N14/3    | adc_data[9]      | in    | IOB69[B] | LVCMOS33 | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+U17/3    | adc_data[6]      | in    | IOB71[A] | LVCMOS33 | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+U18/3    | adc_data[5]      | in    | IOB71[B] | LVCMOS33 | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+T17/3    | adc_data[8]      | in    | IOB73[A] | LVCMOS33 | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+T18/3    | adc_data[7]      | in    | IOB73[B] | LVCMOS33 | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+N15/3    | -                | in    | IOB75[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+N16/3    | adc_data[11]     | in    | IOB75[B] | LVCMOS33 | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+P17/3    | out1[3]          | out   | IOB77[A] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+P18/3    | out1[2]          | out   | IOB77[B] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+N17/3    | out1[5]          | out   | IOB79[A] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+N18/3    | out1[4]          | out   | IOB79[B] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+M16/3    | pwmout[0]        | out   | IOB81[A] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+M18/3    | pwmout[3]        | out   | IOB81[B] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+L17/3    | out1[7]          | out   | IOB83[A] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+L18/3    | out1[6]          | out   | IOB83[B] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+K17/3    | out1[9]          | out   | IOB85[A] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+K18/3    | out1[8]          | out   | IOB85[B] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+J16/3    | pwmout[6]        | out   | IOB87[A] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+H17/3    | out1[11]         | out   | IOB89[A] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+H18/3    | out1[10]         | out   | IOB89[B] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+L15/3    | pwmout[1]        | out   | IOB91[A] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+L16/3    | pwmout[4]        | out   | IOB91[B] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+H2/6     | -                | in    | IOL3[A]  | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+H1/6     | -                | in    | IOL3[B]  | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+K4/6     | -                | in    | IOL5[A]  | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+K3/6     | -                | in    | IOL5[B]  | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+J1/6     | -                | in    | IOL7[B]  | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+L4/6     | -                | in    | IOL9[A]  | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+L3/6     | -                | in    | IOL9[B]  | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+K2/6     | -                | in    | IOL12[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+K1/6     | -                | in    | IOL12[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+L2/6     | -                | in    | IOL14[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+L1/6     | -                | in    | IOL14[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+M3/6     | -                | in    | IOL16[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+M1/6     | -                | in    | IOL16[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+N2/6     | -                | in    | IOL18[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+N1/6     | -                | in    | IOL18[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+P2/6     | tmds_data_p[2]   | out   | IOL21[A] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+P1/6     | -                | in    | IOL21[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+A17/10   | -                | in    | IOR1[A]  | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+D15/10   | -                | in    | IOR1[B]  | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+B18/10   | -                | in    | IOR3[A]  | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+D16/10   | -                | out   | IOR3[B]  | LVCMOS33 | 8     | UP        | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+H12/2    | spi_miso         | in    | IOR5[A]  | LVCMOS33 | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+G13/2    | protocol_data    | out   | IOR5[B]  | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+F14/2    | out0[10]         | out   | IOR7[A]  | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+G14/2    | out0[11]         | out   | IOR7[B]  | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+C17/2    | out0[12]         | out   | IOR9[A]  | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+C18/2    | out0[13]         | out   | IOR9[B]  | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+D17/2    | out0[8]          | out   | IOR12[A] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+D18/2    | out0[9]          | out   | IOR12[B] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+F15/2    | spi_cs_n         | out   | IOR14[A] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+F16/2    | protocol_clk     | out   | IOR14[B] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+E16/2    | test_signal_clk  | in    | IOR16[A] | LVCMOS33 | OFF   | NONE      | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+E18/2    | -                | in    | IOR16[B] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+H13/2    | out0[2]          | out   | IOR18[A] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+H14/2    | out0[3]          | out   | IOR18[B] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+F17/2    | out0[4]          | out   | IOR20[A] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+F18/2    | out0[5]          | out   | IOR20[B] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+G16/2    | out0[6]          | out   | IOR22[A] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+G18/2    | out0[7]          | out   | IOR22[B] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+H15/2    | pwmout[7]        | out   | IOR24[A] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+J13/2    | clk0             | out   | IOR26[A] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+K14/2    | WT0              | out   | IOR26[B] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+K12/2    | clk1             | out   | IOR29[A] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+K13/2    | WT1              | out   | IOR29[B] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+L12/2    | out1[13]         | out   | IOR31[A] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+L13/2    | out1[12]         | out   | IOR31[B] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+K15/2    | out0[0]          | out   | IOR33[A] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+K16/2    | out0[1]          | out   | IOR33[B] | LVCMOS33 | 8     | NONE      | OFF       | OFF        | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+R16/11   | -                | in    | IOR35[A] | LVCMOS33 | 8     | UP        | OFF       | ON         | OFF        | OFF        | OFF             | OFF           | 3.3   | MEDIUM       
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+=============================================================================================================================================================================================
+
+

@@ -1,0 +1,67 @@
+<?xml version="1" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW5A-25A" pn="GW5A-LV25UG324ES">gw5a25a-006</Device>
+    <FileList>
+        <File path="src/AD9767.v" type="file.verilog" enable="1"/>
+        <File path="src/AD9767_DDS_ZONG/gowin_pll/gowin_pll_dds.v" type="file.verilog" enable="1"/>
+        <File path="src/AD9767_DDS_ZONG/gowin_prom/rom_sine.v" type="file.verilog" enable="1"/>
+        <File path="src/AD9767_DDS_ZONG/gowin_prom_sawtooth/rom_sawtooth.v" type="file.verilog" enable="1"/>
+        <File path="src/AD9767_DDS_ZONG/gowin_prom_suare/rom_square.v" type="file.verilog" enable="1"/>
+        <File path="src/AD9767_DDS_ZONG/gowin_prom_triangle/rom_triangle.v" type="file.verilog" enable="1"/>
+        <File path="src/Gowin_PLL_24/Gowin_PLL_24.v" type="file.verilog" enable="1"/>
+        <File path="src/TOP.v" type="file.verilog" enable="1"/>
+        <File path="src/adc_top/ad9226_capture.v" type="file.verilog" enable="1"/>
+        <File path="src/adc_top/async_fifo.v" type="file.verilog" enable="1"/>
+        <File path="src/adc_top/top_adc.v" type="file.verilog" enable="1"/>
+        <File path="src/adc_top/uart_rx.v" type="file.verilog" enable="1"/>
+        <File path="src/adc_top/uart_tx.v" type="file.verilog" enable="1"/>
+        <File path="src/celiang2/freq_duty_to_uart_rx.v" type="file.verilog" enable="1"/>
+        <File path="src/ceshi.v" type="file.verilog" enable="1"/>
+        <File path="src/dac_data_controller.v" type="file.verilog" enable="1"/>
+        <File path="src/dac_data_convert.v" type="file.verilog" enable="1"/>
+        <File path="src/daccom.v" type="file.verilog" enable="1"/>
+        <File path="src/dds1.v" type="file.verilog" enable="1"/>
+        <File path="src/fifo_crtl.v" type="file.verilog" enable="1"/>
+        <File path="src/fifo_top/fifo_top.v" type="file.verilog" enable="1"/>
+        <File path="src/fixed_point_divider/fixed_point_divider.v" type="file.verilog" enable="1"/>
+        <File path="src/gowin_pll/gowin_pll.v" type="file.verilog" enable="1"/>
+        <File path="src/hdmi/ad9226_capture_2.v" type="file.verilog" enable="1"/>
+        <File path="src/hdmi/async_fifo_2.v" type="file.verilog" enable="1"/>
+        <File path="src/hdmi/dvi_encoder.v" type="file.verilog" enable="1"/>
+        <File path="src/hdmi/gowin_ddr/gowin_ddr.v" type="file.verilog" enable="1"/>
+        <File path="src/hdmi/gowin_pll/gowin_pll.v" type="file.verilog" enable="1"/>
+        <File path="src/hdmi/hdmi_color.v" type="file.verilog" enable="1"/>
+        <File path="src/hdmi/vga/disp_driver.v" type="file.verilog" enable="1"/>
+        <File path="src/hdmi/vga/disp_parameter_cfg.v" type="file.verilog" enable="1"/>
+        <File path="src/hdmi/wave_generator.v" type="file.verilog" enable="1"/>
+        <File path="src/i2c_master.v" type="file.verilog" enable="1"/>
+        <File path="src/i2c_slave.v" type="file.verilog" enable="1"/>
+        <File path="src/pwm_data_convert.v" type="file.verilog" enable="1"/>
+        <File path="src/pwm_out.v" type="file.verilog" enable="1"/>
+        <File path="src/pwmcom.v" type="file.verilog" enable="1"/>
+        <File path="src/select_protocol.v" type="file.verilog" enable="1"/>
+        <File path="src/selector.v" type="file.verilog" enable="1"/>
+        <File path="src/spi/spi.v" type="file.verilog" enable="1"/>
+        <File path="src/sync_fifo/sync_rx_pkt_fifo.v" type="file.verilog" enable="1"/>
+        <File path="src/sync_fifo/sync_tx_pkt_fifo.v" type="file.verilog" enable="1"/>
+        <File path="src/sync_fifo/usb_fifo.v" type="file.verilog" enable="1"/>
+        <File path="src/sync_fifo/usb_fifo_mine.v" type="file.verilog" enable="0"/>
+        <File path="src/uart/uart.v" type="file.verilog" enable="1"/>
+        <File path="src/uart/usb_uart_config.v" type="file.verilog" enable="1"/>
+        <File path="src/uart3.v" type="file.verilog" enable="1"/>
+        <File path="src/uart3_system_controller.v" type="file.verilog" enable="1"/>
+        <File path="src/usb2_0_softphy/usb2_0_softphy.v" type="file.verilog" enable="1"/>
+        <File path="src/usb_descriptor.v" type="file.verilog" enable="1"/>
+        <File path="src/usb_device_controller/usb_device_controller.v" type="file.verilog" enable="1"/>
+        <File path="src/which.v" type="file.verilog" enable="1"/>
+        <File path="src/wjb/gowin_pll_wjb.v" type="file.verilog" enable="1"/>
+        <File path="src/uart/uart_rx.vhd" type="file.vhdl" enable="1"/>
+        <File path="src/uart/uart_tx.vhd" type="file.vhdl" enable="1"/>
+        <File path="src/usb_ref.cst" type="file.cst" enable="1"/>
+        <File path="src/usb_ref.sdc" type="file.sdc" enable="1"/>
+        <File path="src/usb_refdesign.rao" type="file.gao" enable="0"/>
+    </FileList>
+</Project>

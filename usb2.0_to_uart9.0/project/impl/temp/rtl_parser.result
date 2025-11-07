@@ -1,0 +1,602 @@
+[
+ {
+  "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+  "InstLine" : 1,
+  "InstName" : "Top",
+  "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+  "ModuleLine" : 1,
+  "ModuleName" : "Top",
+  "SubInsts" : [
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 170,
+    "InstName" : "uart3_inst",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/uart3.v",
+    "ModuleLine" : 2,
+    "ModuleName" : "uart3"
+   },
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 189,
+    "InstName" : "u_SPI_MASTER",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/spi/spi.v",
+    "ModuleLine" : 4,
+    "ModuleName" : "spi"
+   },
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 217,
+    "InstName" : "u_I2C_MASTER",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/i2c_master.v",
+    "ModuleLine" : 8,
+    "ModuleName" : "I2C_MASTER"
+   },
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 240,
+    "InstName" : "u_pwmcom",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/pwmcom.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "pwmcom"
+   },
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 253,
+    "InstName" : "u_pwm_data_convert",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/pwm_data_convert.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "pwm_data_convert"
+   },
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 260,
+    "InstName" : "u_pwm_out",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/pwm_out.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "pwm_out"
+   },
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 288,
+    "InstName" : "u_daccom",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/daccom.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "daccom"
+   },
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 300,
+    "InstName" : "u_dac_data_convert",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/dac_data_convert.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "dac_data_convert"
+   },
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 305,
+    "InstName" : "u_dac_data_controller",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/dac_data_controller.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "dac_data_controller"
+   },
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 321,
+    "InstName" : "Gowin_PLL_125M_inst",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/AD9767_DDS_ZONG/gowin_pll/gowin_pll_dds.v",
+    "ModuleLine" : 10,
+    "ModuleName" : "Gowin_PLL_125M"
+   },
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 329,
+    "InstName" : "AD9767_inst",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/AD9767.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "AD9767",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/AD9767.v",
+      "InstLine" : 68,
+      "InstName" : "Gowin_PLL_125M_inst",
+      "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/AD9767_DDS_ZONG/gowin_pll/gowin_pll_dds.v",
+      "ModuleLine" : 10,
+      "ModuleName" : "Gowin_PLL_125M"
+     },
+     {
+      "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/AD9767.v",
+      "InstLine" : 128,
+      "InstName" : "dds_module_inst0",
+      "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/dds1.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "dds_module",
+      "SubInsts" : [
+       {
+        "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/dds1.v",
+        "InstLine" : 56,
+        "InstName" : "rom_sine_inst",
+        "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/AD9767_DDS_ZONG/gowin_prom/rom_sine.v",
+        "ModuleLine" : 10,
+        "ModuleName" : "rom_sine"
+       },
+       {
+        "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/dds1.v",
+        "InstLine" : 65,
+        "InstName" : "rom_suqare_inst",
+        "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/AD9767_DDS_ZONG/gowin_prom_suare/rom_square.v",
+        "ModuleLine" : 10,
+        "ModuleName" : "rom_square"
+       },
+       {
+        "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/dds1.v",
+        "InstLine" : 73,
+        "InstName" : "rom_triangle_inst",
+        "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/AD9767_DDS_ZONG/gowin_prom_triangle/rom_triangle.v",
+        "ModuleLine" : 10,
+        "ModuleName" : "rom_triangle"
+       },
+       {
+        "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/dds1.v",
+        "InstLine" : 81,
+        "InstName" : "rom_sawtooth_inst",
+        "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/AD9767_DDS_ZONG/gowin_prom_sawtooth/rom_sawtooth.v",
+        "ModuleLine" : 10,
+        "ModuleName" : "rom_sawtooth"
+       }
+      ]
+     },
+     {
+      "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/AD9767.v",
+      "InstLine" : 137,
+      "InstName" : "dds_module_inst1",
+      "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/dds1.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "dds_module",
+      "SubInsts" : [
+       {
+        "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/dds1.v",
+        "InstLine" : 56,
+        "InstName" : "rom_sine_inst",
+        "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/AD9767_DDS_ZONG/gowin_prom/rom_sine.v",
+        "ModuleLine" : 10,
+        "ModuleName" : "rom_sine"
+       },
+       {
+        "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/dds1.v",
+        "InstLine" : 65,
+        "InstName" : "rom_suqare_inst",
+        "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/AD9767_DDS_ZONG/gowin_prom_suare/rom_square.v",
+        "ModuleLine" : 10,
+        "ModuleName" : "rom_square"
+       },
+       {
+        "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/dds1.v",
+        "InstLine" : 73,
+        "InstName" : "rom_triangle_inst",
+        "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/AD9767_DDS_ZONG/gowin_prom_triangle/rom_triangle.v",
+        "ModuleLine" : 10,
+        "ModuleName" : "rom_triangle"
+       },
+       {
+        "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/dds1.v",
+        "InstLine" : 81,
+        "InstName" : "rom_sawtooth_inst",
+        "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/AD9767_DDS_ZONG/gowin_prom_sawtooth/rom_sawtooth.v",
+        "ModuleLine" : 10,
+        "ModuleName" : "rom_sawtooth"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 355,
+    "InstName" : "Gowin_PLL_24",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/Gowin_PLL_24/Gowin_PLL_24.v",
+    "ModuleLine" : 10,
+    "ModuleName" : "Gowin_PLL_24"
+   },
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 360,
+    "InstName" : "Gowin_PLL",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/gowin_pll/gowin_pll.v",
+    "ModuleLine" : 10,
+    "ModuleName" : "Gowin_PLL"
+   },
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 397,
+    "InstName" : "uart3_system_controller",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/uart3_system_controller.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "uart3_system_controller"
+   },
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 412,
+    "InstName" : "selector",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/selector.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "selector"
+   },
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 456,
+    "InstName" : "u_UART",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/uart/uart.v",
+    "ModuleLine" : 12,
+    "ModuleName" : "UART",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/uart/uart.v",
+      "InstLine" : 82,
+      "InstName" : "uart_tx_inst",
+      "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/uart/uart_tx.vhd",
+      "ModuleLine" : 14,
+      "ModuleName" : "UART_TX"
+     },
+     {
+      "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/uart/uart.v",
+      "InstLine" : 106,
+      "InstName" : "uart_rx_inst",
+      "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/uart/uart_rx.vhd",
+      "ModuleLine" : 14,
+      "ModuleName" : "UART_RX"
+     },
+     {
+      "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/uart/uart.v",
+      "InstLine" : 128,
+      "InstName" : "your_instance_name",
+      "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/fixed_point_divider/fixed_point_divider.v",
+      "ModuleLine" : 1000,
+      "ModuleName" : "Fixed_Point_Divider_Top",
+      "SubInsts" : [
+       {
+        "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/fixed_point_divider/fixed_point_divider.v",
+        "InstLine" : 1017,
+        "InstName" : "u_fra_div",
+        "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/fixed_point_divider/fixed_point_divider.v",
+        "ModuleLine" : 1,
+        "ModuleName" : "~qdiv.Fixed_Point_Divider_Top"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 483,
+    "InstName" : "usb_fifo",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/sync_fifo/usb_fifo.v",
+    "ModuleLine" : 89,
+    "ModuleName" : "usb_fifo",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/sync_fifo/usb_fifo.v",
+      "InstLine" : 667,
+      "InstName" : "usb_tx_buf_ep2",
+      "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/sync_fifo/usb_fifo.v",
+      "ModuleLine" : 1279,
+      "ModuleName" : "usb_tx_buf",
+      "SubInsts" : [
+       {
+        "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/sync_fifo/usb_fifo.v",
+        "InstLine" : 1322,
+        "InstName" : "clk_cross_fifo",
+        "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/sync_fifo/usb_fifo.v",
+        "ModuleLine" : 1565,
+        "ModuleName" : "clk_cross_fifo"
+       },
+       {
+        "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/sync_fifo/usb_fifo.v",
+        "InstLine" : 1385,
+        "InstName" : "sync_tx_pkt_fifo",
+        "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/sync_fifo/sync_tx_pkt_fifo.v",
+        "ModuleLine" : 22,
+        "ModuleName" : "sync_tx_pkt_fifo"
+       }
+      ]
+     },
+     {
+      "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/sync_fifo/usb_fifo.v",
+      "InstLine" : 689,
+      "InstName" : "usb_rx_buf_ep2",
+      "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/sync_fifo/usb_fifo.v",
+      "ModuleLine" : 1402,
+      "ModuleName" : "usb_rx_buf",
+      "SubInsts" : [
+       {
+        "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/sync_fifo/usb_fifo.v",
+        "InstLine" : 1458,
+        "InstName" : "sync_rx_pkt_fifo",
+        "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/sync_fifo/sync_rx_pkt_fifo.v",
+        "ModuleLine" : 22,
+        "ModuleName" : "sync_rx_pkt_fifo"
+       },
+       {
+        "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/sync_fifo/usb_fifo.v",
+        "InstLine" : 1502,
+        "InstName" : "clk_cross_fifo",
+        "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/sync_fifo/usb_fifo.v",
+        "ModuleLine" : 1565,
+        "ModuleName" : "clk_cross_fifo"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 531,
+    "InstName" : "u_usb_device_controller_top",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/usb_device_controller/usb_device_controller.v",
+    "ModuleLine" : 6792,
+    "ModuleName" : "USB_Device_Controller_Top",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/usb_device_controller/usb_device_controller.v",
+      "InstLine" : 6923,
+      "InstName" : "u_usb_device_controller",
+      "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/usb_device_controller/usb_device_controller.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "~usb_device_controller.USB_Device_Controller_Top"
+     }
+    ]
+   },
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 609,
+    "InstName" : "u_usb_desc",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/usb_descriptor.v",
+    "ModuleLine" : 3,
+    "ModuleName" : "usb_desc"
+   },
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 637,
+    "InstName" : "u_USB_SoftPHY_Top",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/usb2_0_softphy/usb2_0_softphy.v",
+    "ModuleLine" : 4741,
+    "ModuleName" : "USB2_0_SoftPHY_Top",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/usb2_0_softphy/usb2_0_softphy.v",
+      "InstLine" : 4814,
+      "InstName" : "usb2_0_softphy",
+      "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/usb2_0_softphy/usb2_0_softphy.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "~usb2_0_softphy.USB2_0_SoftPHY_Top"
+     }
+    ]
+   },
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 665,
+    "InstName" : "u_usb_uart_config",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/uart/usb_uart_config.v",
+    "ModuleLine" : 12,
+    "ModuleName" : "usb_uart_config"
+   },
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 709,
+    "InstName" : "u_ceshi",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/ceshi.v",
+    "ModuleLine" : 10,
+    "ModuleName" : "ceshi"
+   },
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 724,
+    "InstName" : "u_freq_duty_to_uart_rx",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/celiang2/freq_duty_to_uart_rx.v",
+    "ModuleLine" : 9,
+    "ModuleName" : "freq_duty_to_uart_rx"
+   },
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 743,
+    "InstName" : "u_FIFO_CTRL",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/fifo_crtl.v",
+    "ModuleLine" : 4,
+    "ModuleName" : "fifo_crtl"
+   },
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 756,
+    "InstName" : "your_instance_name",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/wjb/gowin_pll_wjb.v",
+    "ModuleLine" : 10,
+    "ModuleName" : "Gowin_PLL_wjb"
+   },
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 764,
+    "InstName" : "u_top_adc",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/adc_top/top_adc.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "top_adc",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/adc_top/top_adc.v",
+      "InstLine" : 41,
+      "InstName" : "CAP",
+      "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/adc_top/ad9226_capture.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "ad9226_capture"
+     },
+     {
+      "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/adc_top/top_adc.v",
+      "InstLine" : 71,
+      "InstName" : "your_instance_name",
+      "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/fifo_top/fifo_top.v",
+      "ModuleLine" : 1098,
+      "ModuleName" : "fifo_top",
+      "SubInsts" : [
+       {
+        "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/fifo_top/fifo_top.v",
+        "InstLine" : 1131,
+        "InstName" : "fifo_inst",
+        "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/fifo_top/fifo_top.v",
+        "ModuleLine" : 1,
+        "ModuleName" : "~fifo.fifo_top"
+       }
+      ]
+     },
+     {
+      "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/adc_top/top_adc.v",
+      "InstLine" : 98,
+      "InstName" : "TX",
+      "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/adc_top/uart_tx.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "uart_tx"
+     },
+     {
+      "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/adc_top/top_adc.v",
+      "InstLine" : 115,
+      "InstName" : "RX",
+      "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/adc_top/uart_rx.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "uart_rx"
+     }
+    ]
+   },
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 776,
+    "InstName" : "which",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/which.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "which"
+   },
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 784,
+    "InstName" : "select_protocol_inst",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/select_protocol.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "select_protocol"
+   },
+   {
+    "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/TOP.v",
+    "InstLine" : 798,
+    "InstName" : "hdmi_color",
+    "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/hdmi/hdmi_color.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "hdmi_color",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/hdmi/hdmi_color.v",
+      "InstLine" : 36,
+      "InstName" : "adc_capture_2_2inst",
+      "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/hdmi/ad9226_capture_2.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "ad9226_capture_2"
+     },
+     {
+      "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/hdmi/hdmi_color.v",
+      "InstLine" : 52,
+      "InstName" : "adc_fifo_inst",
+      "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/hdmi/async_fifo_2.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "async_fifo_2"
+     },
+     {
+      "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/hdmi/hdmi_color.v",
+      "InstLine" : 71,
+      "InstName" : "Gowin_PLL_inst",
+      "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/hdmi/gowin_pll/gowin_pll.v",
+      "ModuleLine" : 10,
+      "ModuleName" : "Gowin_PLL_1"
+     },
+     {
+      "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/hdmi/hdmi_color.v",
+      "InstLine" : 90,
+      "InstName" : "disp_driver_inst",
+      "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/hdmi/vga/disp_driver.v",
+      "ModuleLine" : 18,
+      "ModuleName" : "disp_driver"
+     },
+     {
+      "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/hdmi/hdmi_color.v",
+      "InstLine" : 115,
+      "InstName" : "wave_generator_inst",
+      "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/hdmi/wave_generator.v",
+      "ModuleLine" : 5,
+      "ModuleName" : "wave_generator"
+     },
+     {
+      "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/hdmi/hdmi_color.v",
+      "InstLine" : 128,
+      "InstName" : "dvi_encoder_inst",
+      "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/hdmi/dvi_encoder.v",
+      "ModuleLine" : 38,
+      "ModuleName" : "dvi_encoder",
+      "SubInsts" : [
+       {
+        "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/hdmi/dvi_encoder.v",
+        "InstLine" : 58,
+        "InstName" : "encb",
+        "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/hdmi/dvi_encoder.v",
+        "ModuleLine" : 106,
+        "ModuleName" : "encode"
+       },
+       {
+        "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/hdmi/dvi_encoder.v",
+        "InstLine" : 68,
+        "InstName" : "encg",
+        "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/hdmi/dvi_encoder.v",
+        "ModuleLine" : 106,
+        "ModuleName" : "encode"
+       },
+       {
+        "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/hdmi/dvi_encoder.v",
+        "InstLine" : 78,
+        "InstName" : "encr",
+        "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/hdmi/dvi_encoder.v",
+        "ModuleLine" : 106,
+        "ModuleName" : "encode"
+       },
+       {
+        "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/hdmi/dvi_encoder.v",
+        "InstLine" : 88,
+        "InstName" : "serdes_4b_10to1_inst",
+        "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/hdmi/dvi_encoder.v",
+        "ModuleLine" : 222,
+        "ModuleName" : "serdes_4b_10to1",
+        "SubInsts" : [
+         {
+          "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/hdmi/dvi_encoder.v",
+          "InstLine" : 323,
+          "InstName" : "Gowin_DDR_1",
+          "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/hdmi/gowin_ddr/gowin_ddr.v",
+          "ModuleLine" : 9,
+          "ModuleName" : "Gowin_DDR"
+         },
+         {
+          "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/hdmi/dvi_encoder.v",
+          "InstLine" : 361,
+          "InstName" : "Gowin_DDR_2",
+          "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/hdmi/gowin_ddr/gowin_ddr.v",
+          "ModuleLine" : 9,
+          "ModuleName" : "Gowin_DDR"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "InstFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/adc_top/async_fifo.v",
+  "InstLine" : 1,
+  "InstName" : "async_fifo",
+  "ModuleFile" : "C:/Users/Administrator/Desktop/fpga/12/usb2.0_to_uart7.0/usb2.0_to_uart9.0/project/src/adc_top/async_fifo.v",
+  "ModuleLine" : 1,
+  "ModuleName" : "async_fifo"
+ }
+]

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE gowin-synthesis-project>
+<Project>
+    <Version>beta</Version>
+    <Device id="GW5A-25A" package="UBGA324" speed="1" partNumber="GW5A-LV25UG324ES"/>
+    <FileList>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\AD9767.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\AD9767_DDS_ZONG\gowin_pll\gowin_pll_dds.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\AD9767_DDS_ZONG\gowin_prom\rom_sine.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\AD9767_DDS_ZONG\gowin_prom_sawtooth\rom_sawtooth.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\AD9767_DDS_ZONG\gowin_prom_suare\rom_square.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\AD9767_DDS_ZONG\gowin_prom_triangle\rom_triangle.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\Gowin_PLL_24\Gowin_PLL_24.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\TOP.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\ad9226_capture.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\async_fifo.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\top_adc.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\uart_rx.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\adc_top\uart_tx.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\celiang2\freq_duty_to_uart_rx.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\ceshi.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\dac_data_controller.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\dac_data_convert.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\daccom.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\dds1.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\fifo_crtl.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\fifo_top\fifo_top.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\fixed_point_divider\fixed_point_divider.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\gowin_pll\gowin_pll.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\ad9226_capture_2.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\async_fifo_2.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\dvi_encoder.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\gowin_ddr\gowin_ddr.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\gowin_pll\gowin_pll.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\hdmi_color.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\vga\disp_driver.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\vga\disp_parameter_cfg.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\hdmi\wave_generator.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\i2c_master.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\i2c_slave.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\pwm_data_convert.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\pwm_out.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\pwmcom.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\select_protocol.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\selector.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\spi\spi.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\sync_fifo\sync_rx_pkt_fifo.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\sync_fifo\sync_tx_pkt_fifo.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\sync_fifo\usb_fifo.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart\uart.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart\usb_uart_config.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart3.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart3_system_controller.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb2_0_softphy\usb2_0_softphy.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb_descriptor.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\usb_device_controller\usb_device_controller.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\which.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\wjb\gowin_pll_wjb.v" type="verilog"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart\uart_rx.vhd" type="vhdl"/>
+        <File path="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\src\uart\uart_tx.vhd" type="vhdl"/>
+    </FileList>
+    <OptionList>
+        <Option type="disable_insert_pad" value="0"/>
+        <Option type="looplimit" value="2000"/>
+        <Option type="output_file" value="C:\Users\Administrator\Desktop\fpga\12\usb2.0_to_uart7.0\usb2.0_to_uart9.0\project\impl\gwsynthesis\gowin_usb_refdesign.vg"/>
+        <Option type="print_all_synthesis_warning" value="0"/>
+        <Option type="ram_rw_check" value="1"/>
+        <Option type="top_module" value="Top"/>
+        <Option type="verilog_language" value="verilog-2001"/>
+        <Option type="vhdl_language" value="vhdl-2008"/>
+    </OptionList>
+</Project>

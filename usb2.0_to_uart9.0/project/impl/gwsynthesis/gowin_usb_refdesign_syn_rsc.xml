@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="Top" Register="43" Lut="94">
+    <SubModule name="uart3_inst" Register="65" Lut="113"/>
+    <SubModule name="u_SPI_MASTER" Register="33" Lut="57"/>
+    <SubModule name="u_I2C_MASTER" Register="26" Lut="45"/>
+    <SubModule name="u_pwmcom" Register="79" Lut="32"/>
+    <SubModule name="u_pwm_out" Register="264" Alu="504" Lut="2417" MULTALU27X18="1" Ssram="112"/>
+    <SubModule name="u_daccom" Register="106" Lut="35"/>
+    <SubModule name="u_dac_data_controller" Register="27" MULT27X36="1"/>
+    <SubModule name="AD9767_inst" Register="276" Lut="2">
+        <SubModule name="Gowin_PLL_125M_inst"/>
+        <SubModule name="dds_module_inst0" Register="90" Alu="38" Lut="43">
+            <SubModule name="rom_sine_inst" Bsram="1"/>
+            <SubModule name="rom_suqare_inst" Bsram="1"/>
+            <SubModule name="rom_triangle_inst" Bsram="1"/>
+            <SubModule name="rom_sawtooth_inst" Bsram="1"/>
+        </SubModule>
+        <SubModule name="dds_module_inst1" Register="90" Alu="38" Lut="43">
+            <SubModule name="rom_sine_inst" Bsram="1"/>
+            <SubModule name="rom_suqare_inst" Bsram="1"/>
+            <SubModule name="rom_triangle_inst" Bsram="1"/>
+            <SubModule name="rom_sawtooth_inst" Bsram="1"/>
+        </SubModule>
+    </SubModule>
+    <SubModule name="Gowin_PLL_24"/>
+    <SubModule name="Gowin_PLL"/>
+    <SubModule name="selector" Lut="34"/>
+    <SubModule name="u_UART" Register="31" Lut="1">
+        <SubModule name="uart_tx_inst" Register="104" Alu="24" Lut="207"/>
+        <SubModule name="uart_rx_inst" Register="106" Alu="24" Lut="159"/>
+        <SubModule name="your_instance_name" Register="126" Alu="69" Lut="122"/>
+    </SubModule>
+    <SubModule name="usb_fifo" Register="13" Lut="13">
+        <SubModule name="usb_tx_buf_ep2" Register="15" Lut="5">
+            <SubModule name="clk_cross_fifo" Register="64" Alu="6" Lut="57" Ssram="8"/>
+            <SubModule name="sync_tx_pkt_fifo" Register="66" Alu="84" Lut="59" Bsram="4"/>
+        </SubModule>
+        <SubModule name="usb_rx_buf_ep2" Register="15" Lut="12">
+            <SubModule name="sync_rx_pkt_fifo" Register="43" Alu="60" Lut="30" Bsram="2"/>
+            <SubModule name="clk_cross_fifo" Register="65" Alu="12" Lut="64" Ssram="8"/>
+        </SubModule>
+    </SubModule>
+    <SubModule name="u_usb_device_controller_top" Register="487" Alu="105" Lut="1457"/>
+    <SubModule name="u_usb_desc" Lut="85"/>
+    <SubModule name="u_USB_SoftPHY_Top" Register="430" Alu="14" Lut="1023" Bsram="2"/>
+    <SubModule name="u_usb_uart_config" Register="101" Lut="100"/>
+    <SubModule name="u_ceshi" Register="314" Lut="193"/>
+    <SubModule name="u_freq_duty_to_uart_rx" Register="167" Lut="192"/>
+    <SubModule name="your_instance_name"/>
+    <SubModule name="u_top_adc" Register="47" Lut="49">
+        <SubModule name="CAP" Register="12"/>
+        <SubModule name="your_instance_name" Register="108" Alu="13" Lut="90" Bsram="4"/>
+        <SubModule name="TX" Register="31" Lut="43"/>
+        <SubModule name="RX" Register="25" Lut="42"/>
+    </SubModule>
+    <SubModule name="select_protocol_inst" Lut="7"/>
+    <SubModule name="hdmi_color" Register="3" Lut="4">
+        <SubModule name="adc_capture_2_2inst" Register="12"/>
+        <SubModule name="adc_fifo_inst" Register="102" Alu="13" Lut="70" Bsram="3"/>
+        <SubModule name="Gowin_PLL_inst"/>
+        <SubModule name="disp_driver_inst" Register="29" Alu="22" Lut="37"/>
+        <SubModule name="wave_generator_inst" Register="25" Alu="9" Lut="128" MULTALU27X18="1" Bsram="1"/>
+        <SubModule name="dvi_encoder_inst">
+            <SubModule name="encb" Register="14" Alu="8" Lut="15"/>
+            <SubModule name="encg" Register="11" Alu="7" Lut="18"/>
+            <SubModule name="encr" Register="12" Alu="7" Lut="18"/>
+            <SubModule name="serdes_4b_10to1_inst" Register="41" Lut="37">
+                <SubModule name="Gowin_DDR_1"/>
+                <SubModule name="Gowin_DDR_2"/>
+            </SubModule>
+        </SubModule>
+    </SubModule>
+</Module>
